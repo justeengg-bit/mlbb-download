@@ -6,7 +6,7 @@ Files:
 - index.html
 - styles.css
 - script.js
-- downloads/MLBB-Literacy-Basics-Builder-v1.0.0-signed.apk
+- downloads/MLBB-Literacy-Basics-Builder-v1.1.0-signed.apk
 - printables/app_download_qr.png
 - printables/pre_test_qr.png
 - printables/post_test_qr.png
@@ -16,7 +16,7 @@ Current live site:
 https://justeengg-bit.github.io/mlbb-download/
 
 Current direct APK URL:
-https://justeengg-bit.github.io/mlbb-download/downloads/MLBB-Literacy-Basics-Builder-v1.0.0-signed.apk
+https://justeengg-bit.github.io/mlbb-download/downloads/MLBB-Literacy-Basics-Builder-v1.1.0-signed.apk
 
 Deploy:
 Upload the full distribution-site folder contents to a static host.
